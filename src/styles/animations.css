@@ -1,0 +1,33 @@
+@keyframes gradientFloat {
+  0% { transform: translate3d(0,0,0) scale(1); }
+  50% { transform: translate3d(-1.2%, 1.1%, 0) scale(1.02); }
+  100% { transform: translate3d(0,0,0) scale(1); }
+}
+
+@keyframes blobDrift{
+  0%{ transform: translate3d(0,0,0) scale(1); }
+  50%{ transform: translate3d(42px, 18px, 0) scale(1.06); }
+  100%{ transform: translate3d(0,0,0) scale(1); }
+}
+
+@keyframes heartRise {
+  0% { transform: translate3d(0, 0, 0) scale(0.9); opacity: 0; }
+  12% { opacity: 0.85; }
+  100% { transform: translate3d(var(--drift, 0px), -110vh, 0) scale(1.15); opacity: 0; }
+}
+
+@keyframes paperWiggle {
+  0% { transform: rotate(-0.2deg) translateY(0px); }
+  50% { transform: rotate(0.2deg) translateY(-2px); }
+  100% { transform: rotate(-0.2deg) translateY(0px); }
+}
+
+@keyframes sheen {
+  0%{ transform: translate3d(-6%, -4%, 0) rotate(14deg); opacity: 0.55; }
+  50%{ transform: translate3d(6%, 4%, 0) rotate(14deg); opacity: 0.78; }
+  100%{ transform: translate3d(-6%, -4%, 0) rotate(14deg); opacity: 0.55; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  *{ animation: none !important; transition: none !important; }
+}

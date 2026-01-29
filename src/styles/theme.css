@@ -1,0 +1,20 @@
+:root{
+  --bg1: #ffd4e2;
+  --bg2: #ffeaf1;
+  --ink: #2b1b23;
+  --muted: rgba(43, 27, 35, 0.65);
+
+  --pink: #ff4d88;
+  --rose: #ff7aa8;
+  --red: #ff3b5c;
+
+  --stroke: rgba(255, 120, 160, 0.28);
+  --card: rgba(255, 255, 255, 0.66);
+  --card2: rgba(255, 255, 255, 0.78);
+
+  --shadow: 0 18px 50px rgba(255, 59, 92, 0.16);
+  --radius: 22px;
+
+  --hand: "Patrick Hand", system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  --sans: "Nunito", system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
